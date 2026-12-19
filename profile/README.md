@@ -1,7 +1,9 @@
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/intake-es/.github/main/profile/banner-dark.png">
   <img src="https://raw.githubusercontent.com/intake-es/.github/main/profile/banner-light.png" alt="Intake, the customer service platform to grow your business">
 </picture>
+</p>
 
 <p align="center">
   Intake answers every customer on chat, email and WhatsApp, gets the task done, and hands the rest to the right person on your team.
